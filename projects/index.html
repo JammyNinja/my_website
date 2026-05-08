@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Louis Auger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">Louis Auger</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header reveal">
+    <p class="page-eyebrow">My work</p>
+    <h1 class="page-title">Projects</h1>
+  </div>
+
+  <section class="section reveal">
+    <div class="projects-list">
+
+      <!-- PROJECT 1 -->
+      <div class="project-row">
+        <div class="project-row-left">
+          <div class="project-row-top">
+            <h3>Chess Analysis API</h3>
+            <span class="project-status">In progress</span>
+          </div>
+          <p>REST API for chess position analysis powered by Stockfish. Accepts FEN strings, returns evaluations and best moves. Streamlit frontend for interactive exploration.</p>
+          <div class="tech-list">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">FastAPI</span>
+            <span class="tech-pill">python-chess</span>
+            <span class="tech-pill">Stockfish</span>
+            <span class="tech-pill">Streamlit</span>
+          </div>
+        </div>
+        <div class="project-row-right">
+          <a class="ext-link" href="https://github.com/louisauger" target="_blank">↗</a>
+        </div>
+      </div>
+
+      <!-- ADD PROJECTS BELOW — copy the block above and paste it here -->
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Louis Auger</p>
+    <div class="footer-links">
+      <a href="https://github.com/louisauger" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/louisauger" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
