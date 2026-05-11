@@ -12,7 +12,7 @@
 <body>
 
   <nav>
-    <a class="nav-logo" href="index.html">Louis Auger</a>
+    <a class="nav-logo" href="/">Louis Auger</a>
     <ul class="nav-links">
       <li><a href="/">Home</a></li>
       <li><a href="/projects" class="active">Projects</a></li>
@@ -28,7 +28,7 @@
     <div class="projects-list">
 
       <!-- PROJECT 1 -->
-      <div class="project-row">
+      <div class="project-row" onclick="window.location='/projects/chess'">
         <div class="project-row-left">
           <div class="project-row-top">
             <h3>Chess Analysis API</h3>
@@ -42,9 +42,10 @@
             <span class="tech-pill">Stockfish</span>
             <span class="tech-pill">Streamlit</span>
           </div>
-        </div>
-        <div class="project-row-right">
-          <a class="ext-link" href="https://github.com/JammyNinja" target="_blank">↗</a>
+          <div class="project-row-actions">
+            <a class="btn-project" href="/projects/chess">View project →</a>
+            <a class="btn-project btn-project--ghost" href="https://github.com/JammyNinja" target="_blank" onclick="event.stopPropagation()">GitHub ↗</a>
+          </div>
         </div>
       </div>
 
